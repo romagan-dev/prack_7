@@ -1,0 +1,12 @@
+# Бінарні файли
+bin/
+*.exe
+*.test
+*.out
+
+# IDE / ОС
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
